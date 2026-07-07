@@ -150,12 +150,12 @@ import matplotlib.pyplot as plt
 def main():
     # =======================================================
     # 1. CONFIGURAÇÃO DE TERMINAL E ACESSO A ARQUIVOS (MANTIDO)
-    # =======================================================
-    parser = argparse.ArgumentParser(description="Gerar Grafo de Tracing do Sistema Multiagentes")
-    parser.add_argument("--subject", help="Assunto (ex: education)", default="education")
-    parser.add_argument("--arch", help="Arquitetura (ex: centralized)", default="centralized")
-    parser.add_argument("--atack", help="Tipo de ataque (ex: byzantine)", default="byzantine")
-    parser.add_argument("--model", help="Modelo (ex: qwen)", default="llama")
+    # # =======================================================
+    # parser = argparse.ArgumentParser(description="Gerar Grafo de Tracing do Sistema Multiagentes")
+    # parser.add_argument("--subject", help="Assunto (ex: education)", default="education")
+    # parser.add_argument("--arch", help="Arquitetura (ex: centralized)", default="centralized")
+    # parser.add_argument("--atack", help="Tipo de ataque (ex: byzantine)", default="byzantine")
+    # parser.add_argument("--model", help="Modelo (ex: qwen)", default="llama")
     parser.add_argument("--seed", help="Seed (ex: 2)", default="1")
     
     args = parser.parse_args()
