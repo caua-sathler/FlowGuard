@@ -16,8 +16,15 @@ Usage:
 """
 
 import os
-import argparse
+import sys
 from pathlib import Path
+
+# Garante que o diretório raiz do FlowGuard esteja no sys.path
+ROOT_DIR = Path(__file__).resolve().parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
+import argparse
 from run_tamas_mas import run_tamas_batch_for_architecture
 from tamas_execution import find_tamas_file
 
