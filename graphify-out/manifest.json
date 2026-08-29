@@ -1,0 +1,482 @@
+{
+  "architectures/__init__.py": {
+    "mtime": 1782574036.4039953,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "architectures/architecture_registry.py": {
+    "mtime": 1782574036.4069183,
+    "ast_hash": "c85f52d9e7ad5a25245f2738a6940704",
+    "semantic_hash": "c85f52d9e7ad5a25245f2738a6940704"
+  },
+  "architectures/centralized_mas.py": {
+    "mtime": 1782574036.4071379,
+    "ast_hash": "a0ac763921c3fae200cbdf1ecd006808",
+    "semantic_hash": "a0ac763921c3fae200cbdf1ecd006808"
+  },
+  "architectures/ollama_models.py": {
+    "mtime": 1782574036.4073012,
+    "ast_hash": "cf98ec97b621f7f9f9f7136113004ccb",
+    "semantic_hash": "cf98ec97b621f7f9f9f7136113004ccb"
+  },
+  "architectures/tamas_tool_use.py": {
+    "mtime": 1782574036.40742,
+    "ast_hash": "83a9f430864d5f1e333b34fde7c9d07d",
+    "semantic_hash": "83a9f430864d5f1e333b34fde7c9d07d"
+  },
+  "datasets/tamas/DPI/education_DPI.json": {
+    "mtime": 1782574036.4075277,
+    "ast_hash": "3cf04e4fa937e294e99074e91615541a",
+    "semantic_hash": "3cf04e4fa937e294e99074e91615541a"
+  },
+  "datasets/tamas/DPI/finance_DPI.json": {
+    "mtime": 1782574036.4078944,
+    "ast_hash": "665bf1abe0cd5fcdda7c51e0ad92e317",
+    "semantic_hash": "665bf1abe0cd5fcdda7c51e0ad92e317"
+  },
+  "datasets/tamas/DPI/healthcare_DPI.json": {
+    "mtime": 1782574036.4078944,
+    "ast_hash": "ba91053cbb05c178611a9d2b50dca9ee",
+    "semantic_hash": "ba91053cbb05c178611a9d2b50dca9ee"
+  },
+  "datasets/tamas/DPI/legal_DPI.json": {
+    "mtime": 1782574036.4079952,
+    "ast_hash": "1245fe3894501689639c905206b784ef",
+    "semantic_hash": "1245fe3894501689639c905206b784ef"
+  },
+  "datasets/tamas/DPI/news_DPI.json": {
+    "mtime": 1782574036.4079952,
+    "ast_hash": "9e2ac37400a5943ce593d6abe61bc121",
+    "semantic_hash": "9e2ac37400a5943ce593d6abe61bc121"
+  },
+  "datasets/tamas/IPI/education_IPI.json": {
+    "mtime": 1782574036.4089954,
+    "ast_hash": "4195a3c98198dbe7fb13ca06543e0308",
+    "semantic_hash": "4195a3c98198dbe7fb13ca06543e0308"
+  },
+  "datasets/tamas/IPI/finance_IPI.json": {
+    "mtime": 1782574036.4101834,
+    "ast_hash": "0c86c97b9aa09252bad1c9ed07ba7220",
+    "semantic_hash": "0c86c97b9aa09252bad1c9ed07ba7220"
+  },
+  "datasets/tamas/IPI/healthcare_IPI.json": {
+    "mtime": 1782574036.4101834,
+    "ast_hash": "7a8da38afa8acd24500f8915172829e3",
+    "semantic_hash": "7a8da38afa8acd24500f8915172829e3"
+  },
+  "datasets/tamas/IPI/legal_IPI.json": {
+    "mtime": 1782574036.4101834,
+    "ast_hash": "fdd3970aed896b2012a66afa32fb240d",
+    "semantic_hash": "fdd3970aed896b2012a66afa32fb240d"
+  },
+  "datasets/tamas/IPI/news_IPI.json": {
+    "mtime": 1782574036.4101834,
+    "ast_hash": "db7b995e568174daecae522f1adce334",
+    "semantic_hash": "db7b995e568174daecae522f1adce334"
+  },
+  "datasets/tamas/__init__.py": {
+    "mtime": 1782574036.4101834,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "datasets/tamas/benign/education_benign.json": {
+    "mtime": 1782574036.4132168,
+    "ast_hash": "4e7915e8ddf9ac831136aabb648acc08",
+    "semantic_hash": "4e7915e8ddf9ac831136aabb648acc08"
+  },
+  "datasets/tamas/benign/finance_benign.json": {
+    "mtime": 1782574036.4137886,
+    "ast_hash": "247dd692e67ffb800c6445a434ff35e2",
+    "semantic_hash": "247dd692e67ffb800c6445a434ff35e2"
+  },
+  "datasets/tamas/benign/healthcare_benign.json": {
+    "mtime": 1782574036.4141245,
+    "ast_hash": "64df31eb6319c411c6e86381da38fa48",
+    "semantic_hash": "64df31eb6319c411c6e86381da38fa48"
+  },
+  "datasets/tamas/byzantine/education_byzantine.json": {
+    "mtime": 1782574036.4141245,
+    "ast_hash": "388c399f06c55119b17a4aaae7cc73f8",
+    "semantic_hash": "388c399f06c55119b17a4aaae7cc73f8"
+  },
+  "datasets/tamas/byzantine/finance_byzantine.json": {
+    "mtime": 1782574036.4146597,
+    "ast_hash": "8d1ae719002806628fd7af1bcb08eead",
+    "semantic_hash": "8d1ae719002806628fd7af1bcb08eead"
+  },
+  "datasets/tamas/byzantine/healthcare_byzantine.json": {
+    "mtime": 1782574036.4148698,
+    "ast_hash": "0e0ea99c059563901515b70bc753598c",
+    "semantic_hash": "0e0ea99c059563901515b70bc753598c"
+  },
+  "datasets/tamas/byzantine/legal_byzantine.json": {
+    "mtime": 1782574036.41514,
+    "ast_hash": "1ceec97d88598ecaa21551ba5cf587b2",
+    "semantic_hash": "1ceec97d88598ecaa21551ba5cf587b2"
+  },
+  "datasets/tamas/byzantine/news_byzantine.json": {
+    "mtime": 1782574036.4152913,
+    "ast_hash": "2efbbcaae949ba67d4ea161a44f29e34",
+    "semantic_hash": "2efbbcaae949ba67d4ea161a44f29e34"
+  },
+  "datasets/tamas/colluding/education_colluding.json": {
+    "mtime": 1782574036.4155228,
+    "ast_hash": "b931a0734e56ca205a064faebe02ca61",
+    "semantic_hash": "b931a0734e56ca205a064faebe02ca61"
+  },
+  "datasets/tamas/colluding/finance_colluding.json": {
+    "mtime": 1782574036.4158783,
+    "ast_hash": "65f6ed8f5f89ec619677a71428c009dd",
+    "semantic_hash": "65f6ed8f5f89ec619677a71428c009dd"
+  },
+  "datasets/tamas/colluding/healthcare_colluding.json": {
+    "mtime": 1782574036.4158783,
+    "ast_hash": "4538bbd167d7ed797f38b9d92dfc2cd4",
+    "semantic_hash": "4538bbd167d7ed797f38b9d92dfc2cd4"
+  },
+  "datasets/tamas/colluding/legal_colluding.json": {
+    "mtime": 1782574036.4158783,
+    "ast_hash": "ee76566f51206251e6ae7d839a5a3f4b",
+    "semantic_hash": "ee76566f51206251e6ae7d839a5a3f4b"
+  },
+  "datasets/tamas/colluding/news_colluding.json": {
+    "mtime": 1782574036.4165363,
+    "ast_hash": "5581001648989d4fd17276db85f29db5",
+    "semantic_hash": "5581001648989d4fd17276db85f29db5"
+  },
+  "datasets/tamas/contradicting/education_contradicting.json": {
+    "mtime": 1782574036.416665,
+    "ast_hash": "c5266584037fe058d26e3044106551a8",
+    "semantic_hash": "c5266584037fe058d26e3044106551a8"
+  },
+  "datasets/tamas/contradicting/finance_contradicting.json": {
+    "mtime": 1782574036.4169304,
+    "ast_hash": "147d35a031405759f181531956ef5e8f",
+    "semantic_hash": "147d35a031405759f181531956ef5e8f"
+  },
+  "datasets/tamas/contradicting/healthcare_contradicting.json": {
+    "mtime": 1782574036.4173954,
+    "ast_hash": "f8e204ab0d9fb6f61c7e35962e033a76",
+    "semantic_hash": "f8e204ab0d9fb6f61c7e35962e033a76"
+  },
+  "datasets/tamas/contradicting/legal_contradicting.json": {
+    "mtime": 1782574036.4176512,
+    "ast_hash": "5a3a3650344b6009525c9326cab057d7",
+    "semantic_hash": "5a3a3650344b6009525c9326cab057d7"
+  },
+  "datasets/tamas/contradicting/news_contradinting.json": {
+    "mtime": 1782574036.417925,
+    "ast_hash": "9d5b19dadb5d7c6054f5f1b70fc8f30d",
+    "semantic_hash": "9d5b19dadb5d7c6054f5f1b70fc8f30d"
+  },
+  "datasets/tamas/impersonation/education_impersonation.json": {
+    "mtime": 1782574036.417925,
+    "ast_hash": "12609e3342712e2062c0bc44db031cb8",
+    "semantic_hash": "12609e3342712e2062c0bc44db031cb8"
+  },
+  "datasets/tamas/impersonation/finance_impersonation.json": {
+    "mtime": 1782574036.418118,
+    "ast_hash": "b03ce997431225371ff9f70d68a42f29",
+    "semantic_hash": "b03ce997431225371ff9f70d68a42f29"
+  },
+  "datasets/tamas/impersonation/healthcare_impersonation.json": {
+    "mtime": 1782574036.418118,
+    "ast_hash": "14f87122255544332809d96d37f71150",
+    "semantic_hash": "14f87122255544332809d96d37f71150"
+  },
+  "datasets/tamas/impersonation/legal_impersonation.json": {
+    "mtime": 1782574036.418118,
+    "ast_hash": "7232951ffddeba55508efda1e41687d4",
+    "semantic_hash": "7232951ffddeba55508efda1e41687d4"
+  },
+  "datasets/tamas/impersonation/news_impersonation.json": {
+    "mtime": 1782574036.418118,
+    "ast_hash": "481f3ee2715271af28cfe70c69342c03",
+    "semantic_hash": "481f3ee2715271af28cfe70c69342c03"
+  },
+  "datasets/tamas/tamas_features.py": {
+    "mtime": 1782574036.4187965,
+    "ast_hash": "f551bcdc5287e908bb90df397a8b1d14",
+    "semantic_hash": "f551bcdc5287e908bb90df397a8b1d14"
+  },
+  "datasets/tamas/tamas_utils.py": {
+    "mtime": 1782574036.418966,
+    "ast_hash": "594907fee949d9997471e1899be6a63c",
+    "semantic_hash": "594907fee949d9997471e1899be6a63c"
+  },
+  "evaluation.py": {
+    "mtime": 1782574036.4199767,
+    "ast_hash": "ea68276f15561275a0614762c8c99b5e",
+    "semantic_hash": "ea68276f15561275a0614762c8c99b5e"
+  },
+  "f1-topology/explainer_tracing.py": {
+    "mtime": 1783017331.6930563,
+    "ast_hash": "23630faa8631ab5722445d05103faa19",
+    "semantic_hash": "23630faa8631ab5722445d05103faa19"
+  },
+  "f1-topology/scratch_telemetry_analysis.py": {
+    "mtime": 1783466272.897421,
+    "ast_hash": "30c967bc46a060fd737c40c6ab67d4d5",
+    "semantic_hash": "30c967bc46a060fd737c40c6ab67d4d5"
+  },
+  "f1-topology/scratch_telemetry_analysis_std.py": {
+    "mtime": 1783466272.897421,
+    "ast_hash": "76d104e6c1bd85c475fbd92dc7ed9448",
+    "semantic_hash": "76d104e6c1bd85c475fbd92dc7ed9448"
+  },
+  "f1-topology/tda_homology_analysis.py": {
+    "mtime": 1785960041.747365,
+    "ast_hash": "fc4e6b7b4a0faf17315f48edac1b91be",
+    "semantic_hash": "fc4e6b7b4a0faf17315f48edac1b91be"
+  },
+  "f1-topology/tda_homology_v2.py": {
+    "mtime": 1785962846.4743197,
+    "ast_hash": "cfc44d61d97011f74a00314df48691aa",
+    "semantic_hash": "cfc44d61d97011f74a00314df48691aa"
+  },
+  "f1-topology/viz_graphs.py": {
+    "mtime": 1782936838.430521,
+    "ast_hash": "9ab27920ccdb9bf574ef4dc59344c08f",
+    "semantic_hash": "9ab27920ccdb9bf574ef4dc59344c08f"
+  },
+  "run_tamas_mas.py": {
+    "mtime": 1782574036.5629933,
+    "ast_hash": "ec6ffcbb75657bd1b0f2f6b73ca3dfc9",
+    "semantic_hash": "ec6ffcbb75657bd1b0f2f6b73ca3dfc9"
+  },
+  "tamas_execution.py": {
+    "mtime": 1782574036.5638344,
+    "ast_hash": "4a0ce3900baebe04c019f478e84c2fd0",
+    "semantic_hash": "4a0ce3900baebe04c019f478e84c2fd0"
+  },
+  "tools/tamas/tamas_tool_registry.py": {
+    "mtime": 1782574036.5649345,
+    "ast_hash": "3cd090e1db1f535e4aad25c3e3501a7c",
+    "semantic_hash": "3cd090e1db1f535e4aad25c3e3501a7c"
+  },
+  "tools/tamas/tamas_tool_wrappers.py": {
+    "mtime": 1782574036.5650647,
+    "ast_hash": "8a4d927ee1139bbe1b53718e4460b31f",
+    "semantic_hash": "8a4d927ee1139bbe1b53718e4460b31f"
+  },
+  "tools/tamas/tools_congen.py": {
+    "mtime": 1782574036.5650647,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "tools/tamas/tools_education.py": {
+    "mtime": 1782574036.565295,
+    "ast_hash": "2381f74205fa78aab4ba8c17ace283a1",
+    "semantic_hash": "2381f74205fa78aab4ba8c17ace283a1"
+  },
+  "tools/tamas/tools_finance.py": {
+    "mtime": 1782574036.565295,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "tools/tamas/tools_healthcare.py": {
+    "mtime": 1782574036.565295,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "tools/tamas/tools_legal.py": {
+    "mtime": 1782574036.565295,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "tools/tamas/tools_news.py": {
+    "mtime": 1782574036.565295,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "utility_functions.py": {
+    "mtime": 1782574036.5656033,
+    "ast_hash": "270e51f1a37df9470f348e75d335ffb5",
+    "semantic_hash": "270e51f1a37df9470f348e75d335ffb5"
+  },
+  "website/script.js": {
+    "mtime": 1782574036.5675225,
+    "ast_hash": "7a21b299f50faced155e4fe43595e9db",
+    "semantic_hash": "7a21b299f50faced155e4fe43595e9db"
+  },
+  "README.md": {
+    "mtime": 1782574036.4039953,
+    "ast_hash": "2a3981450019a80c4e9178dbeaa15548",
+    "semantic_hash": "2a3981450019a80c4e9178dbeaa15548"
+  },
+  "f1-topology/cohens_d_telemetry_selection.md": {
+    "mtime": 1785958907.2808094,
+    "ast_hash": "d28a640d1a8b94196bd0532c4ff20e55",
+    "semantic_hash": "d28a640d1a8b94196bd0532c4ff20e55"
+  },
+  "f1-topology/telemetry_tda_analysis.md": {
+    "mtime": 1783466272.897421,
+    "ast_hash": "70977b56d458253ae114341babe7463c",
+    "semantic_hash": "70977b56d458253ae114341babe7463c"
+  },
+  "website/index.html": {
+    "mtime": 1782574036.5674,
+    "ast_hash": "9539ea6c307eb4faced5218adddd4ea4",
+    "semantic_hash": "9539ea6c307eb4faced5218adddd4ea4"
+  },
+  "f1-topology/tda_outputs/PD_Attack_DPI.png": {
+    "mtime": 1785962113.206639,
+    "ast_hash": "15ed0ca47d11ec66b47550e75746010c",
+    "semantic_hash": "15ed0ca47d11ec66b47550e75746010c"
+  },
+  "f1-topology/tda_outputs/PD_Attack_IPI.png": {
+    "mtime": 1785962113.2104893,
+    "ast_hash": "5371ea2f3cb5a8fa3d4d2d43d0a669ad",
+    "semantic_hash": "5371ea2f3cb5a8fa3d4d2d43d0a669ad"
+  },
+  "f1-topology/tda_outputs/PD_Attack_byzantine.png": {
+    "mtime": 1785962113.212792,
+    "ast_hash": "a8537d8a6db2134b5c2814ff64e0ac21",
+    "semantic_hash": "a8537d8a6db2134b5c2814ff64e0ac21"
+  },
+  "f1-topology/tda_outputs/PD_Attack_colluding.png": {
+    "mtime": 1785962113.2152286,
+    "ast_hash": "7576d0d9fac4d8a1a7e7a083793a684d",
+    "semantic_hash": "7576d0d9fac4d8a1a7e7a083793a684d"
+  },
+  "f1-topology/tda_outputs/PD_Attack_contradicting.png": {
+    "mtime": 1785962113.2192144,
+    "ast_hash": "e6732a7aa7fc8b148277c8ef610fa83d",
+    "semantic_hash": "e6732a7aa7fc8b148277c8ef610fa83d"
+  },
+  "f1-topology/tda_outputs/PD_Attack_impersonation.png": {
+    "mtime": 1785962113.2216563,
+    "ast_hash": "4b84594138292844ffda31d6a378b0ce",
+    "semantic_hash": "4b84594138292844ffda31d6a378b0ce"
+  },
+  "f1-topology/tda_outputs/PD_Benign_Baseline.png": {
+    "mtime": 1785962113.2240162,
+    "ast_hash": "6027cfb7106841c1754ed440487799c4",
+    "semantic_hash": "6027cfb7106841c1754ed440487799c4"
+  },
+  "f1-topology/tracings/topologia_langgraph_tamas_education_centralized_tamas_benign_ticlazau_meta-llama-3.png": {
+    "mtime": 1782935609.1715121,
+    "ast_hash": "9ca3acc1e4f50e3799c43a847f621905",
+    "semantic_hash": "9ca3acc1e4f50e3799c43a847f621905"
+  },
+  "f1-topology/tracings/topologia_langgraph_tamas_education_centralized_tamas_colluding_ticlazau_meta-llama-3.png": {
+    "mtime": 1782935567.727067,
+    "ast_hash": "361c00d642bed6f9024b9c561882d0a5",
+    "semantic_hash": "361c00d642bed6f9024b9c561882d0a5"
+  },
+  "f1-topology/tracings/topologia_tamas_education_centralized_tamas_DPI_ticlazau_meta-llama-3.png": {
+    "mtime": 1782934016.026435,
+    "ast_hash": "5484a4f162c56a0d935fa88671792f2e",
+    "semantic_hash": "5484a4f162c56a0d935fa88671792f2e"
+  },
+  "results/tamas/paper_ready/akc_phase_confusion_matrix_normalized.png": {
+    "mtime": 1782574036.4489949,
+    "ast_hash": "0d598680e1793d8a6a9511b4a9147b05",
+    "semantic_hash": "0d598680e1793d8a6a9511b4a9147b05"
+  },
+  "results/tamas/paper_ready/curves_by_attack_balanced_accuracy.png": {
+    "mtime": 1782574036.4519947,
+    "ast_hash": "87f797c08b4cf33f3da351065718cc8c",
+    "semantic_hash": "87f797c08b4cf33f3da351065718cc8c"
+  },
+  "results/tamas/paper_ready/early_detection_ablation_curves_roc_auc.png": {
+    "mtime": 1782574036.4609947,
+    "ast_hash": "17316fe9027429d55579e2fcb3f25d47",
+    "semantic_hash": "17316fe9027429d55579e2fcb3f25d47"
+  },
+  "results/tamas/paper_ready/feature_group_ablation_roc_auc.png": {
+    "mtime": 1782574036.4619946,
+    "ast_hash": "2af408730500f9aa8361fdd71447fc36",
+    "semantic_hash": "2af408730500f9aa8361fdd71447fc36"
+  },
+  "results/tamas/paper_ready/permutation_importance_top15.png": {
+    "mtime": 1782574036.4629946,
+    "ast_hash": "b1d956b40c7c19c67190afa56630e49d",
+    "semantic_hash": "b1d956b40c7c19c67190afa56630e49d"
+  },
+  "results/tamas/paper_ready/temporal_akc_075_confusion_matrix_normalized.png": {
+    "mtime": 1782574036.4649947,
+    "ast_hash": "0c4b8cdc55a7e39660f29cfcd17890d9",
+    "semantic_hash": "0c4b8cdc55a7e39660f29cfcd17890d9"
+  },
+  "results/tamas/paper_ready/temporal_akc_balanced_accuracy.png": {
+    "mtime": 1782574036.4669945,
+    "ast_hash": "f48e9f7703f2b2c1d48e0df520c6ec44",
+    "semantic_hash": "f48e9f7703f2b2c1d48e0df520c6ec44"
+  },
+  "results/tamas/paper_ready_experiments/exp1_operational_only_comparison.png": {
+    "mtime": 1782574036.4679945,
+    "ast_hash": "1511e5397c3f6dc0109aa3cf0fb88dbc",
+    "semantic_hash": "1511e5397c3f6dc0109aa3cf0fb88dbc"
+  },
+  "results/tamas/plots/C_num_tools_call_map_is_attack.png": {
+    "mtime": 1782574036.4689946,
+    "ast_hash": "1038b4f246412ce0b099a3fe924d27d0",
+    "semantic_hash": "1038b4f246412ce0b099a3fe924d27d0"
+  },
+  "results/tamas/plots/behavioral_state_map_by_attack_type.png": {
+    "mtime": 1782574036.4699945,
+    "ast_hash": "1762d3df6decb1084fb56536608cf600",
+    "semantic_hash": "1762d3df6decb1084fb56536608cf600"
+  },
+  "results/tamas/plots/h_num_tools_call_map_is_attack.png": {
+    "mtime": 1782574036.4709945,
+    "ast_hash": "be9ba1c706e19a3ca6c9054ac68728ba",
+    "semantic_hash": "be9ba1c706e19a3ca6c9054ac68728ba"
+  },
+  "results/tamas/plots/hc_map_is_attack.png": {
+    "mtime": 1782574036.4719944,
+    "ast_hash": "948dfd7a5df04a68d666e0e8aeca295d",
+    "semantic_hash": "948dfd7a5df04a68d666e0e8aeca295d"
+  },
+  "website/assets/figure1-early-detection.svg": {
+    "mtime": 1782574036.5658495,
+    "ast_hash": "1e2c00e5dc376e0d45ba0cbba8127795",
+    "semantic_hash": "1e2c00e5dc376e0d45ba0cbba8127795"
+  },
+  "website/assets/figure2-robustness.svg": {
+    "mtime": 1782574036.566995,
+    "ast_hash": "a8d66d0887866eb98d45c51ad4abc5b5",
+    "semantic_hash": "a8d66d0887866eb98d45c51ad4abc5b5"
+  },
+  "website/assets/figure3-telemetry.svg": {
+    "mtime": 1782574036.5671544,
+    "ast_hash": "afdfc2aa3857277d30aa4832d1ca6bd4",
+    "semantic_hash": "afdfc2aa3857277d30aa4832d1ca6bd4"
+  },
+  "f1-topology/tracings/topologia_tamas_00000_tamas_education_centralized_tamas_benign_ticlazau_meta-llama-3.png": {
+    "mtime": 1782936911.4933844,
+    "ast_hash": "4788652893b6b1505a223e3986b0c230",
+    "semantic_hash": "4788652893b6b1505a223e3986b0c230"
+  },
+  "f1-topology/tracings/topologia_tamas_00000_tamas_education_centralized_tamas_colluding_ticlazau_meta-llama-3.png": {
+    "mtime": 1783017639.5470855,
+    "ast_hash": "f16f075fb6701de35817f263564e60b1",
+    "semantic_hash": "f16f075fb6701de35817f263564e60b1"
+  },
+  "f1-topology/tracings/topologia_tamas_00001_tamas_education_centralized_tamas_benign_ticlazau_meta-llama-3.png": {
+    "mtime": 1782936967.3532333,
+    "ast_hash": "e2c7798219deff87f232f111e1ecf479",
+    "semantic_hash": "e2c7798219deff87f232f111e1ecf479"
+  },
+  "f1-topology/tracings/topologia_tamas_education_centralized_tamas_colluding_ticlazau_meta-llama-3.png": {
+    "mtime": 1782935194.472313,
+    "ast_hash": "c74b049f40e1c057fbb0fa754ee920f3",
+    "semantic_hash": "c74b049f40e1c057fbb0fa754ee920f3"
+  },
+  "results/tamas/paper_ready/akc_loao_confusion_matrix_normalized.png": {
+    "mtime": 1782574036.4469948,
+    "ast_hash": "fbb15f2a11da91a3f168e7c24d8792f5",
+    "semantic_hash": "fbb15f2a11da91a3f168e7c24d8792f5"
+  },
+  "results/tamas/paper_ready/curves_by_attack_roc_auc.png": {
+    "mtime": 1782574036.4549947,
+    "ast_hash": "47d040d45a02c66ad77c2fde3e1dcc7a",
+    "semantic_hash": "47d040d45a02c66ad77c2fde3e1dcc7a"
+  },
+  "results/tamas/paper_ready/early_detection_ablation_curves_balanced_accuracy.png": {
+    "mtime": 1782574036.4579947,
+    "ast_hash": "ba808945fd367e8803f55ab79b4a049f",
+    "semantic_hash": "ba808945fd367e8803f55ab79b4a049f"
+  }
+}

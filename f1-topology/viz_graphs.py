@@ -22,7 +22,8 @@ def main():
     
     script_dir = os.path.dirname(os.path.abspath(__file__))
     base_dir = os.path.join(script_dir, "..", "results", "tamas", "raw")
-    output_dir = os.path.join(script_dir, "tracings")
+    model_folder = f"meta-llama:{args.subject}" if "llama" in args.model else f"{args.model}:{args.subject}"
+    output_dir = os.path.join(script_dir, model_folder, "tracings")
     os.makedirs(output_dir, exist_ok=True)
     
     pattern = f"tamas_{args.subject}_{args.arch}_tamas_{args.atack}_*{args.model}*_seed_{args.seed}.json*"

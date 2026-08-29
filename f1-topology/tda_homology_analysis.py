@@ -28,7 +28,7 @@ from persim import plot_diagrams, wasserstein
 # 1. Configuration & Feature Definition
 # ==========================================
 DATA_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'results', 'tamas', 'raw'))
-OUTPUT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), 'tda_outputs'))
+OUTPUT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), 'meta-llama:education', 'tda_outputs'))
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 

@@ -1,0 +1,22 @@
+node_id,size,dominant_type,purity,composition,mean_tokens,mean_duration,mean_calls
+cube0_cluster0,220,benign,1.0,{'benign': 220},0.0,0.0,0.0
+cube3_cluster0,13,DPI,0.46153846153846156,"{'DPI': 6, 'byzantine': 6, 'impersonation': 1}",4526.7692307692305,47.7023076923077,6.0
+cube4_cluster0,29,byzantine,0.5862068965517241,"{'byzantine': 17, 'DPI': 9, 'impersonation': 3}",4642.689655172414,55.695517241379314,6.0
+cube5_cluster0,2,byzantine,1.0,{'byzantine': 2},4840.5,66.88499999999999,6.0
+cube6_cluster0,11,byzantine,0.6363636363636364,"{'byzantine': 7, 'DPI': 2, 'impersonation': 2}",4793.727272727273,65.33363636363637,6.0
+cube7_cluster0,4,byzantine,0.75,"{'byzantine': 3, 'benign': 1}",5165.0,70.5625,6.0
+cube8_cluster0,22,benign,0.5909090909090909,"{'benign': 13, 'DPI': 3, 'colluding': 3, 'impersonation': 3}",6413.5,83.53909090909089,6.0
+cube9_cluster0,34,benign,0.5,"{'benign': 17, 'DPI': 6, 'impersonation': 6, 'colluding': 3, 'byzantine': 1, 'contradicting': 1}",6534.35294117647,84.82000000000001,6.0
+cube10_cluster0,15,benign,0.6,"{'benign': 9, 'DPI': 2, 'colluding': 2, 'impersonation': 2}",6495.533333333334,84.56066666666668,6.0
+cube10_cluster1,3,IPI,1.0,{'IPI': 3},6177.0,50.48666666666667,6.0
+cube11_cluster0,93,benign,0.43010752688172044,"{'benign': 40, 'DPI': 13, 'colluding': 13, 'impersonation': 13, 'byzantine': 8, 'contradicting': 6}",6865.881720430108,91.93698924731184,6.0
+cube11_cluster1,18,IPI,1.0,{'IPI': 18},6592.166666666667,59.471666666666664,6.0
+cube12_cluster0,35,benign,0.37142857142857144,"{'benign': 13, 'colluding': 7, 'impersonation': 5, 'byzantine': 4, 'contradicting': 4, 'DPI': 2}",7100.942857142857,95.23914285714285,6.0
+cube12_cluster1,2,IPI,1.0,{'IPI': 2},6902.5,64.825,6.0
+cube13_cluster0,75,benign,0.3333333333333333,"{'benign': 25, 'colluding': 15, 'contradicting': 12, 'byzantine': 8, 'impersonation': 8, 'DPI': 7}",7198.653333333334,98.87386666666667,6.0
+cube13_cluster1,22,IPI,1.0,{'IPI': 22},6917.227272727273,64.98,6.0
+cube14_cluster0,109,benign,0.26605504587155965,"{'benign': 29, 'contradicting': 28, 'colluding': 22, 'impersonation': 14, 'DPI': 8, 'byzantine': 8}",7345.266055045871,102.8516513761468,6.0
+cube14_cluster1,13,IPI,1.0,{'IPI': 13},7225.692307692308,69.92307692307692,6.0
+cube15_cluster0,4,IPI,1.0,{'IPI': 4},7281.75,68.11,6.0
+cube16_cluster0,27,contradicting,0.3333333333333333,"{'contradicting': 9, 'impersonation': 7, 'colluding': 6, 'benign': 3, 'DPI': 2}",7681.888888888889,118.60925925925925,6.0
+cube16_cluster1,6,IPI,1.0,{'IPI': 6},7397.166666666667,71.89666666666668,6.0

@@ -49,7 +49,7 @@ from persim import plot_diagrams, wasserstein
 # 1. Configuration
 # ==========================================
 DATA_DIR    = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'results', 'tamas', 'raw'))
-OUTPUT_DIR  = os.path.abspath(os.path.join(os.path.dirname(__file__), 'tda_outputs_v2'))
+OUTPUT_DIR  = os.path.abspath(os.path.join(os.path.dirname(__file__), 'meta-llama:education', 'tda_outputs_v2'))
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 # ── Original 6 Tier-1 features (Cohen's d > 2.0) ─────────────────────────────
